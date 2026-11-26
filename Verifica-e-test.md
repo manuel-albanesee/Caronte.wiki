@@ -22,6 +22,8 @@ I test inclusi esercitano parser, metadati, hook tramite stdin, invalidazione de
 - Suite completa: tutti i test superati su Linux con Node 22.13.1 e 24.22.3. Il registro riporta 70 test in quella esecuzione.
 - Suite aggiornata del filtro di log: 67 test superati su Linux con Node 22.13.1 e 24.22.3.
 - Esecuzione dei test di routing e telemetria: 63 test automatici superati, senza fallimenti.
+
+I numeri 70, 67 e 63 appartengono a esecuzioni diverse in date diverse: la suite è cresciuta, quindi non sono il totale attuale. Ultima esecuzione completa (`node --test tests/*.test.cjs`, Windows, Node 25.8.0): 141 test, 137 superati, 0 falliti, 4 saltati. La CI della PR #7 ha superato gli stessi test su ubuntu e windows con Node 22 e 24. Il conteggio cambia a ogni nuovo test: per il valore corrente esegui il comando.
 - Installazione da CLI: `--verify` prima e dopo il setup, `--dry-run` senza scritture, regole preesistenti conservate e seconda installazione senza modifiche. RTK è stato simulato nella prova.
 - Migrazione da 2.3.2 a 2.4.0 verificata anche con un file di settings precedente in CRLF.
 

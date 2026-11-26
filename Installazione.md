@@ -101,7 +101,7 @@ Tutti i dati locali delle dipendenze stanno in `.caronte/` nella root del proget
 | `CLAUDE_CODE_AUTO_COMPACT_WINDOW` | Finestra di auto-compact che può prevalere sui valori del kit. |
 | `UV_TOOL_DIR` | Directory degli strumenti `uv`, usata per trovare Headroom. |
 
-Le fonti non sono concordi su `CARONTE_SKILL_MODE`: la guida descrive il valore `off` per disattivare i suggerimenti, mentre il commento dell'hook `suggest-skills` dice che la variabile non li disattiva più. Verifica il comportamento nella tua versione prima di usarla. Anche `CARONTE_FSR_AUTOINDEX` compare nelle fonti, ma nel codice del kit non è stata trovata: non è descritta in questa pagina.
+I suggerimenti di FastSkillRetrieval sono sempre attivi e l'indicizzazione in background parte da sola all'avvio della sessione. `CARONTE_SKILL_MODE` e `CARONTE_FSR_AUTOINDEX` non sono più lette dal codice del kit (il commento di `suggest-skills.cjs` e i test lo confermano), quindi impostarle non ha effetto. Per usare un'altra cartella di indice resta `CARONTE_SKILL_INDEX`.
 
 ## Opzioni dell'installer
 

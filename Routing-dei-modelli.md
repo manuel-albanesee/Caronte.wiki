@@ -20,11 +20,13 @@ Ogni classe fissa un tetto (`maxModel` e, dove presente, `maxEffort`). Non è un
 | --- | --- | --- | --- | --- |
 | `ricerca` | haiku | low | `ricerca-haiku`, `Explore` | trova, cerca, dove, chi chiama, mappa, elenca |
 | `meccanica` | sonnet | low | `implementazione-sonnet` con effort low; `implementazione-haiku` solo per trasformazioni deterministiche con test | rinomina, sostituisci, typo, formatta, sposta |
-| `sviluppo` | sonnet | nessuno indicato | `implementazione-sonnet`, `ecc-tdd-guide` | implementa, aggiungi, feature, refactor, estendi |
-| `regressione` | sonnet | nessuno indicato | `ecc-tdd-guide`, `implementazione-sonnet` | regressione, bug, correggi, test fallisce, fix |
-| `build` | sonnet | nessuno indicato | resolver ECC del linguaggio, `ecc-build-error-resolver`, `ecc-java-build-resolver` | build, compila, tsc, maven, gradle, errore di tipo |
-| `revisione` | sonnet | nessuno indicato | reviewer ECC del linguaggio, `ecc-code-reviewer` | review, revisiona, audit, controlla il codice |
-| `decisione` | opus | nessuno indicato | `decisione-opus`, oppure il coordinatore se la sessione è già Opus | decidi, scegli, architettura, migrazione, trade-off |
+| `sviluppo` | sonnet | nessun tetto di classe | `implementazione-sonnet`, `ecc-tdd-guide` | implementa, aggiungi, feature, refactor, estendi |
+| `regressione` | sonnet | nessun tetto di classe | `ecc-tdd-guide`, `implementazione-sonnet` | regressione, bug, correggi, test fallisce, fix |
+| `build` | sonnet | nessun tetto di classe | resolver ECC del linguaggio, `ecc-build-error-resolver`, `ecc-java-build-resolver` | build, compila, tsc, maven, gradle, errore di tipo |
+| `revisione` | sonnet | nessun tetto di classe | reviewer ECC del linguaggio, `ecc-code-reviewer` | review, revisiona, audit, controlla il codice |
+| `decisione` | opus | nessun tetto di classe | `decisione-opus`, oppure il coordinatore se la sessione è già Opus | decidi, scegli, architettura, migrazione, trade-off |
+
+Solo `ricerca` e `meccanica` fissano `maxEffort: low` in `policy.json`. Per le altre classi la policy non limita l'effort: vale quello dichiarato dal profilo dell'agent, e `ESCALATION` serve solo per superare il tetto di modello o l'effort del frontmatter.
 
 Le parole chiave sono in italiano e inglese. Si possono adattare al progetto modificando `policy.json`.
 
